@@ -818,7 +818,7 @@
 
   function route() {
     const hash = location.hash || "#/";
-    window.scrollTo({ top: 0, behavior: "instant" });
+    window.scrollTo(0, 0);
 
     if (hash.startsWith("#/exam/")) {
       const id = decodeURIComponent(hash.replace("#/exam/", "").split("?")[0]);
